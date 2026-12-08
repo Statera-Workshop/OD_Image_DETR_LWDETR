@@ -1,0 +1,11 @@
+{
+ "model": "LWDETR",
+ "mAP50": 0.9487,
+ "pass": true,
+ "threshold": 0.6,
+ "config": "lwdetr_small (scripts/lwdetr_small_coco_train.sh)",
+ "init": "misc/LWDETR_small_60e_coco.pth",
+ "epochs": 30,
+ "seed": 0,
+ "commit": "d5e6e6c4add2d24dafb965ced8b50163c50b9788"
+}

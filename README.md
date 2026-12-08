@@ -39,15 +39,16 @@ split is not used for model selection. Convergence threshold for this series: mA
 
 ## Results
 
-| mAP50 (operation test) | Seeds at 2 epochs | Status |
+| mAP50 (default run) | Seeds at 30 epochs | Status |
 | --- | --- | --- |
-| **0.2289** | 0.229 - 0.229 (n=1) | operation test only (2 epochs); 30-epoch convergence run pending |
+| **0.9487** | 0.949 - 0.949 (n=1) | converged |
 
 All runs (sizes, seeds, 60-epoch runs):
 
 | Run | Variant | Init (official COCO checkpoint) | Epochs | Seed | mAP50 |
 | --- | --- | --- | --- | --- | --- |
 | `LWDETR__ep2` | default | `misc/LWDETR_small_60e_coco.pth` | 2 | 0 | 0.229 |
+| `LWDETR` | default | `misc/LWDETR_small_60e_coco.pth` | 30 | 0 | 0.949 |
 
 Per-run records: `results/*.json` (config, init checkpoint, epochs, seed, upstream commit).
 
